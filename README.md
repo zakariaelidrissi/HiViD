@@ -177,7 +177,7 @@ If you use HiViD, please cite the paper (the full reference will be added after 
 ```bibtex
 @article{hivid2026,
   title   = {HiViD: A Multi-Level Annotated Video Benchmark for Video Captioning and Retrieval-Augmented Generation},
-  author  = {First Author and Second Author and Third Author},
+  author  = {El Idrissi, Zakaria and Chadi, Mohamed-Amine and Mouchawrab, Samar},
   journal = {Journal of Data-centric Machine Learning Research},
   year    = {2026},
   note    = {Under review}
@@ -186,4 +186,6 @@ If you use HiViD, please cite the paper (the full reference will be added after 
 
 ## Contact
 
-For questions about the dataset, please open an issue or write to the corresponding author: first.author@institution.edu.
+For questions about the dataset or to request the videos, please open an issue or write to the corresponding author, Zakaria El Idrissi (Mundiapolis University, Casablanca, Morocco): z.el_idrissi@mundiapolis.ma.
+
+Authors: Zakaria El Idrissi and Samar Mouchawrab (Research Development and Innovation Laboratory, Computer Science Department, Mundiapolis University, Casablanca, Morocco), and Mohamed-Amine Chadi (Computer Science Department, Faculty of Sciences Semlalia, Cadi Ayyad University, Marrakech, Morocco).

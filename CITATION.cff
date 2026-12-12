@@ -3,15 +3,20 @@ message: "If you use HiViD, please cite it as below."
 title: "HiViD: A Multi-Level Annotated Video Benchmark for Video Captioning and Retrieval-Augmented Generation"
 type: dataset
 authors:
-  - family-names: "Author"
-    given-names: "First"
-  - family-names: "Author"
-    given-names: "Second"
-  - family-names: "Author"
-    given-names: "Third"
+  - family-names: "El Idrissi"
+    given-names: "Zakaria"
+    email: "z.el_idrissi@mundiapolis.ma"
+    affiliation: "Mundiapolis University"
+    orcid: "https://orcid.org/0009-0001-5853-2558"
+  - family-names: "Chadi"
+    given-names: "Mohamed-Amine"
+    affiliation: "Cadi Ayyad University"
+  - family-names: "Mouchawrab"
+    given-names: "Samar"
+    affiliation: "Mundiapolis University"
 license: CC-BY-NC-4.0
 version: "1.0"
-date-released: "2026-12-01"
+date-released: "2026-12-12"
 keywords:
   - video captioning
   - video retrieval
