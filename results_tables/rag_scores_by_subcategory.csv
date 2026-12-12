@@ -1,0 +1,57 @@
+setting,model,subcategory,R@1,R@5,R@10,R@50,MRR,mean_IoU,"R@1,IoU>=0.3","R@1,IoU>=0.5","R@1,IoU>=0.7",median_rank,mean_candidates,queries
+corpus,CLIP-L14,Complex sound and motion,0.1412,0.3909,0.4956,0.7251,0.2576,0.1412,0.1412,0.1412,0.1412,11.0,2681.0,793
+corpus,CLIP-L14,Context window,0.1192,0.2756,0.3718,0.6077,0.2029,0.1192,0.1192,0.1192,0.1192,26.5,2681.0,780
+corpus,CLIP-L14,Easy,0.1523,0.5033,0.6358,0.8742,0.3124,0.1523,0.1523,0.1523,0.1523,5.0,2681.0,151
+corpus,CLIP-L14,High activity and distractions,0.1719,0.3439,0.4299,0.7557,0.2647,0.1719,0.1719,0.1719,0.1719,14.0,2681.0,221
+corpus,CLIP-L14,Multiple objects or subjects,0.1164,0.374,0.5019,0.792,0.241,0.1164,0.1164,0.1164,0.1164,10.0,2681.0,524
+corpus,CLIP-L14,Partially observed objects,0.1094,0.2344,0.3125,0.5,0.179,0.1094,0.1094,0.1094,0.1094,51.0,2681.0,64
+corpus,CLIP-L14,Scene transitions and changing backgrounds,0.1689,0.473,0.6419,0.8649,0.3146,0.1689,0.1689,0.1689,0.1689,6.0,2681.0,148
+corpus,Random,Complex sound and motion,0.0004,0.0019,0.0037,0.0186,0.0032,,,,,1341.0,2681.0,793
+corpus,Random,Context window,0.0004,0.0019,0.0037,0.0186,0.0032,,,,,1341.0,2681.0,780
+corpus,Random,Easy,0.0004,0.0019,0.0037,0.0186,0.0032,,,,,1341.0,2681.0,151
+corpus,Random,High activity and distractions,0.0004,0.0019,0.0037,0.0186,0.0032,,,,,1341.0,2681.0,221
+corpus,Random,Multiple objects or subjects,0.0004,0.0019,0.0037,0.0186,0.0032,,,,,1341.0,2681.0,524
+corpus,Random,Partially observed objects,0.0004,0.0019,0.0037,0.0186,0.0032,,,,,1341.0,2681.0,64
+corpus,Random,Scene transitions and changing backgrounds,0.0004,0.0019,0.0037,0.0186,0.0032,,,,,1341.0,2681.0,148
+corpus,SigLIP,Complex sound and motion,0.2673,0.5296,0.6381,0.8335,0.3909,0.2673,0.2673,0.2673,0.2673,5.0,2681.0,793
+corpus,SigLIP,Context window,0.209,0.4782,0.5859,0.8244,0.3353,0.209,0.209,0.209,0.209,6.0,2681.0,780
+corpus,SigLIP,Easy,0.2119,0.5762,0.7152,0.9536,0.3813,0.2119,0.2119,0.2119,0.2119,4.0,2681.0,151
+corpus,SigLIP,High activity and distractions,0.2308,0.457,0.5837,0.8552,0.3468,0.2308,0.2308,0.2308,0.2308,7.0,2681.0,221
+corpus,SigLIP,Multiple objects or subjects,0.1546,0.4351,0.5706,0.8531,0.2931,0.1546,0.1546,0.1546,0.1546,7.5,2681.0,524
+corpus,SigLIP,Partially observed objects,0.1719,0.3906,0.6562,0.9688,0.3136,0.1719,0.1719,0.1719,0.1719,6.5,2681.0,64
+corpus,SigLIP,Scene transitions and changing backgrounds,0.1689,0.5811,0.7365,0.9662,0.3588,0.1689,0.1689,0.1689,0.1689,4.0,2681.0,148
+corpus,X-CLIP,Complex sound and motion,0.0328,0.0946,0.1337,0.29,0.0698,0.0328,0.0328,0.0328,0.0328,218.0,2681.0,793
+corpus,X-CLIP,Context window,0.0244,0.0744,0.1205,0.259,0.0545,0.0244,0.0244,0.0244,0.0244,217.0,2681.0,780
+corpus,X-CLIP,Easy,0.053,0.1589,0.2252,0.5762,0.1123,0.053,0.053,0.053,0.053,40.0,2681.0,151
+corpus,X-CLIP,High activity and distractions,0.009,0.0995,0.1357,0.371,0.0528,0.009,0.009,0.009,0.009,94.0,2681.0,221
+corpus,X-CLIP,Multiple objects or subjects,0.0458,0.1336,0.2099,0.4447,0.098,0.0458,0.0458,0.0458,0.0458,74.0,2681.0,524
+corpus,X-CLIP,Partially observed objects,0.0312,0.1719,0.2969,0.7188,0.1114,0.0312,0.0312,0.0312,0.0312,31.0,2681.0,64
+corpus,X-CLIP,Scene transitions and changing backgrounds,0.0135,0.0743,0.1284,0.3108,0.0505,0.0135,0.0135,0.0135,0.0135,122.0,2681.0,148
+within_video,CLIP-L14,Complex sound and motion,0.2976,0.6835,0.8386,1.0,0.4702,0.2976,0.2976,0.2976,0.2976,3.0,46.1148,793
+within_video,CLIP-L14,Context window,0.2013,0.5128,0.6679,0.9795,0.3554,0.2013,0.2013,0.2013,0.2013,5.0,62.0897,780
+within_video,CLIP-L14,Easy,0.1987,0.702,0.9139,1.0,0.4165,0.1987,0.1987,0.1987,0.1987,3.0,26.0596,151
+within_video,CLIP-L14,High activity and distractions,0.2353,0.5747,0.7421,0.9864,0.395,0.2353,0.2353,0.2353,0.2353,4.0,61.0181,221
+within_video,CLIP-L14,Multiple objects or subjects,0.2901,0.6202,0.8111,0.9847,0.4504,0.2901,0.2901,0.2901,0.2901,3.0,63.9542,524
+within_video,CLIP-L14,Partially observed objects,0.1562,0.4375,0.7031,1.0,0.3089,0.1562,0.1562,0.1562,0.1562,6.5,53.125,64
+within_video,CLIP-L14,Scene transitions and changing backgrounds,0.1959,0.5946,0.7973,0.9797,0.3849,0.1959,0.1959,0.1959,0.1959,4.0,48.7162,148
+within_video,Random,Complex sound and motion,0.024,0.1198,0.2396,0.9458,0.1025,,,,,22.0,46.1148,793
+within_video,Random,Context window,0.0179,0.0897,0.1795,0.8154,0.0813,,,,,29.5,62.0897,780
+within_video,Random,Easy,0.0596,0.2914,0.5166,1.0,0.1897,,,,,12.0,26.0596,151
+within_video,Random,High activity and distractions,0.0181,0.0905,0.181,0.8145,0.0823,,,,,29.5,61.0181,221
+within_video,Random,Multiple objects or subjects,0.0229,0.1145,0.229,0.8149,0.0964,,,,,21.0,63.9542,524
+within_video,Random,Partially observed objects,0.0312,0.1562,0.25,0.875,0.1109,,,,,29.5,53.125,64
+within_video,Random,Scene transitions and changing backgrounds,0.027,0.1351,0.2703,0.8716,0.1088,,,,,20.0,48.7162,148
+within_video,SigLIP,Complex sound and motion,0.4086,0.7642,0.8815,0.9987,0.5651,0.4086,0.4086,0.4086,0.4086,2.0,46.1148,793
+within_video,SigLIP,Context window,0.2833,0.641,0.7987,0.9897,0.4504,0.2833,0.2833,0.2833,0.2833,3.0,62.0897,780
+within_video,SigLIP,Easy,0.2517,0.7285,0.9139,1.0,0.4543,0.2517,0.2517,0.2517,0.2517,3.0,26.0596,151
+within_video,SigLIP,High activity and distractions,0.2941,0.6199,0.7149,0.9864,0.439,0.2941,0.2941,0.2941,0.2941,4.0,61.0181,221
+within_video,SigLIP,Multiple objects or subjects,0.3588,0.6889,0.8416,0.9943,0.5048,0.3588,0.3588,0.3588,0.3588,3.0,63.9542,524
+within_video,SigLIP,Partially observed objects,0.2031,0.4219,0.6875,1.0,0.347,0.2031,0.2031,0.2031,0.2031,6.0,53.125,64
+within_video,SigLIP,Scene transitions and changing backgrounds,0.2297,0.6959,0.8851,1.0,0.4434,0.2297,0.2297,0.2297,0.2297,3.0,48.7162,148
+within_video,X-CLIP,Complex sound and motion,0.1299,0.3796,0.5536,0.9836,0.2631,0.1299,0.1299,0.1299,0.1299,9.0,46.1148,793
+within_video,X-CLIP,Context window,0.1,0.3295,0.5218,0.9551,0.223,0.1,0.1,0.1,0.1,10.0,62.0897,780
+within_video,X-CLIP,Easy,0.1192,0.4901,0.7351,1.0,0.2911,0.1192,0.1192,0.1192,0.1192,6.0,26.0596,151
+within_video,X-CLIP,High activity and distractions,0.0498,0.2398,0.3891,0.905,0.1615,0.0498,0.0498,0.0498,0.0498,15.0,61.0181,221
+within_video,X-CLIP,Multiple objects or subjects,0.1489,0.4294,0.6164,0.9408,0.2852,0.1489,0.1489,0.1489,0.1489,7.0,63.9542,524
+within_video,X-CLIP,Partially observed objects,0.0781,0.2969,0.4219,1.0,0.1974,0.0781,0.0781,0.0781,0.0781,13.0,53.125,64
+within_video,X-CLIP,Scene transitions and changing backgrounds,0.0676,0.3243,0.5473,0.973,0.2074,0.0676,0.0676,0.0676,0.0676,9.0,48.7162,148

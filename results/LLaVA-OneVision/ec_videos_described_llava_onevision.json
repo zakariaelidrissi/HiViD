@@ -1,0 +1,112 @@
+[
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_1.mp4",
+    "summary": "The video begins with a black screen displaying a QR code in the bottom left corner. The scene transitions to a title screen with the text 'Mindful Minutes' in green and white, accompanied by a graphic of a green circle and a white dot. The next scene shows a man with a beard and glasses, wearing a green shirt, sitting in front of a white wall with a green plant on the right side. The man is identified as Jeffrey LaPratt, PsyD, with his name and title displayed below him. The video continues with the man remaining in the same position, with the same background and text. The video concludes with the man still in the same position, with the text 'Jeffrey LaPratt, PsyD' displayed below him, and the QR code remains in the bottom left corner throughout the video.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 45.08,
+    "generation_time_s": 4.8
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_2.mp4",
+    "summary": "The video takes place in a lively park setting, where a child dressed in a light-colored hoodie with a pattern and white pants is seen holding a large, worn-out soccer ball with pink and white patches. The child walks around the park, moving from a sandy area to a concrete path, and interacts with the ball by kicking it. The background is filled with other people enjoying the park, some playing on the playground equipment, and others walking around. The scene captures the child's playful interaction with the ball, showcasing the vibrant and active atmosphere of the park.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 31.12,
+    "generation_time_s": 3.5
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_3.mp4",
+    "summary": "The video begins with a child standing in a room, holding a doll with curly hair. The child is dressed in a dark blue hoodie and red patterned pants. The room features a wooden shelf with various items, a red and white striped couch, and a blue and white patterned wall. The child moves around the room, occasionally looking at the doll and adjusting its position. The scene develops as the child continues to hold the doll, now with the doll's curly hair in their hand. The child looks around the room, which includes a red and white striped couch, a wooden shelf with various items, and a blue and white patterned wall. The child then places the doll on a white surface and looks around the room, occasionally glancing at the doll. The video wraps up with a close-up of the child's face, showing their eyes and nose, with the red and white striped couch and a patterned wall in the background.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 32.34,
+    "generation_time_s": 5.2
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_4.mp4",
+    "summary": "The video features a child in a light blue and white outfit, holding a yellow and red object, possibly a toy, and walking around a room with a tiled floor. The child is seen moving around, holding the object, and interacting with someone off-screen. The room is filled with various toys and items scattered on the floor, including a blue plastic container and a red object. The child is also seen holding the hand of an adult, who is wearing a blue shirt and red shoes. The child continues to move around the room, interacting with the adult and the toys. The video concludes with the child walking towards a blue plastic container and then moving out of the frame, leaving the room empty.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 22.13,
+    "generation_time_s": 4.1
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_5.mp4",
+    "summary": "The video begins with a view of a cluttered floor scattered with various toys, including a pink scooter, colorful cups, and pieces of paper. The scene transitions to a child sitting at a desk with a laptop and a mouse. The child, dressed in a pink sweater, interacts with the laptop, touching the screen and the keyboard. The child appears to be playing or exploring the laptop, moving around the desk and reaching towards the laptop screen. The video continues with the child still at the desk, now actively typing on the keyboard. The laptop screen remains on, displaying a white screen, and the child continues to interact with the laptop, moving their hands across the keyboard and occasionally reaching towards the laptop screen.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 42.5,
+    "generation_time_s": 4.1
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_6.mp4",
+    "summary": "The video begins with a child in a light gray hoodie and light gray pants playing with a soccer ball on a sandy surface near a soccer field. The child kicks the ball and then picks it up, holding it in their arms. The scene transitions to another child in a blue shirt with a red and yellow design and a white sleeve, who is also playing with a soccer ball on the same sandy surface. The child in the blue shirt is seen bending down to pick up the ball. The video then shows the child in the light gray hoodie and light gray pants walking towards a soccer goal, passing by a fence and a person in a red shirt and white pants. The child approaches the goal and kicks the soccer ball towards it. The final scene shows the child in the light gray hoodie and light gray pants holding a soccer ball with pink and white patterns, walking towards the camera while still holding the ball.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 28.43,
+    "generation_time_s": 5.0
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_7.mp4",
+    "summary": "The video begins with a person sitting at a table in a room with a dark blue wall and shelves holding plants. The person is wearing a gray t-shirt with a graphic design and is holding a small object. The scene transitions to a close-up of a camera's screen displaying a person with red hair and a red shirt in an outdoor setting. The camera's screen shows various settings such as 'REC', 'ISO', 'FOCUS PEAKING', and 'NO CARD'. The person in the video is seen adjusting the camera settings. The video then shows a close-up of the camera's screen displaying the same person with red hair and a red shirt in an outdoor setting. The camera's screen shows various settings such as 'REC', 'ISO', 'FOCUS PEAKING', and 'NO CARD'. The person in the video is seen adjusting the camera settings. The video then shows a close-up of the camera's screen displaying the settings for 'FOCUS PEAKING'. The person in the video is seen adjusting the camera settings. The video concludes with the person in the gray t-shirt with a graphic design holding a small object and speaking.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 53.25,
+    "generation_time_s": 6.2
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_8.mp4",
+    "summary": "The video begins with a dark background featuring a QR code in the bottom right corner. It transitions to an animated character with a beard, wearing a black cap and blue gloves with lightning bolts, standing against a dark background with a QR code. The character is then shown holding a camera, with the same dark background and QR code. The scene shifts to a person with long hair and a beard, wearing a gray t-shirt with a graphic on it, seated at a table in a room with a dark blue wall, shelves with plants, and a lamp. The person is speaking and gesturing with their hands. The video then shows a close-up of a camera on a tripod, displaying a person's face on its screen, with the same dark background and QR code. The camera is then shown in a different setting, displaying a person's face on its screen with various camera settings and a QR code in the bottom right corner. The video concludes with the person in the gray t-shirt continuing to speak and gesture with their hands, with the same background and QR code.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 52.33,
+    "generation_time_s": 5.8
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_9.mp4",
+    "summary": "The video begins with a person sitting at a table in a room with a dark blue wall and shelves holding small plants. The person is wearing a gray t-shirt with a graphic design and is holding a small object in their right hand. The room is illuminated by a table lamp and a floor lamp. The scene transitions to a close-up of a professional camera setup, including a monitor displaying a blue screen and various camera equipment attached to it. The camera is positioned in a room with a window and some kitchen items in the background. The video then shows the person standing on a street at night, holding the camera and adjusting it. The scene shifts to the person standing on a beach at sunset, holding the camera and adjusting it. The video concludes with the person back at the table in the room, still holding the small object and speaking.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 20.71,
+    "generation_time_s": 4.8
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_10.mp4",
+    "summary": "The video features a child sitting on a black and white herringbone-patterned mat, wearing a yellow outfit adorned with colorful cartoon characters. The child is playing with a white stuffed toy, which appears to be a duck, and occasionally interacts with a pair of slippers. The child is seen moving around, reaching out, and holding the toy. The background includes a blue mat and a green curtain. Throughout the video, the text 'الك عجبت ببنتي' (The child is amazed by his daughter) is displayed at the bottom of the screen, accompanied by a laughing emoji. The video concludes with a black screen displaying the Instagram logo and the same text.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 9.27,
+    "generation_time_s": 4.0
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_11.mp4",
+    "summary": "The video begins with a man lying on a bench in a park, covered with a green jacket and a newspaper, appearing to be sleeping or resting. The scene transitions to a man in a suit standing in the park, smiling and looking towards the camera. Text appears in Arabic, which translates to 'I am happy to be alive.' The man in the suit then holds up a lottery ticket and a bag of food, symbolizing wealth and sustenance. The scene shifts back to the man lying on the bench, now sitting up and smiling. The man in the suit approaches him, and the man in the green jacket holds out a coin in his hand. The man in the suit then bends down to place the coin on the bench. The video wraps up with the man in the green jacket holding the coin and looking up at the man in the suit, who is bending down to place the coin on the bench.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 92.88,
+    "generation_time_s": 5.0
+  }
+]

@@ -1,0 +1,14 @@
+# Videos are shared on request (see README.md) and are never committed.
+dataset/dataset_videos/**/*.mp4
+dataset/dataset_videos/**/*.avi
+dataset/dataset_videos/**/*.mkv
+dataset/dataset_videos/**/*.mov
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model caches and local outputs
+.cache/
+results_rag/smoke_test/

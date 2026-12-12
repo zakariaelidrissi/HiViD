@@ -1,0 +1,27 @@
+{
+  "device": "NVIDIA GeForce RTX 5080",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.51.3",
+  "frames_per_clip": 8,
+  "image_frames_used": 4,
+  "models": {
+    "CLIP-L14": {
+      "model_id": "openai/clip-vit-large-patch14",
+      "clip_embedding_seconds": 55.4,
+      "query_embedding_and_search_seconds": 1.0,
+      "ms_per_query_search": 0.39
+    },
+    "SigLIP": {
+      "model_id": "google/siglip-so400m-patch14-384",
+      "clip_embedding_seconds": 173.0,
+      "query_embedding_and_search_seconds": 2.6,
+      "ms_per_query_search": 0.96
+    },
+    "X-CLIP": {
+      "model_id": "microsoft/xclip-base-patch32",
+      "clip_embedding_seconds": 54.0,
+      "query_embedding_and_search_seconds": 0.9,
+      "ms_per_query_search": 0.33
+    }
+  }
+}

@@ -1,0 +1,24 @@
+# Captioning baselines (notebook scripts/vc_baselines_colab.ipynb) and retrieval baselines
+torch
+transformers
+accelerate
+bitsandbytes
+huggingface_hub
+sentencepiece
+protobuf
+decord
+av
+opencv-python
+pillow
+numpy
+
+# Scoring and analysis
+pandas
+scipy
+nltk
+pycocoevalcap
+rouge-score
+bert-score
+
+# Figures
+matplotlib

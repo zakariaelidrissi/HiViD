@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use HiViD, please cite it as below."
+title: "HiViD: A Multi-Level Annotated Video Benchmark for Video Captioning and Retrieval-Augmented Generation"
+type: dataset
+authors:
+  - family-names: "Author"
+    given-names: "First"
+  - family-names: "Author"
+    given-names: "Second"
+  - family-names: "Author"
+    given-names: "Third"
+license: CC-BY-NC-4.0
+version: "1.0"
+date-released: "2026-12-01"
+keywords:
+  - video captioning
+  - video retrieval
+  - retrieval-augmented generation
+  - benchmark
+  - difficulty levels

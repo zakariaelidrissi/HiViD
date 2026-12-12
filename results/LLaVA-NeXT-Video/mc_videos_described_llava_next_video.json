@@ -1,0 +1,167 @@
+[
+  {
+    "video_category": "MC",
+    "sub_category": "Moderate_interactions",
+    "video_name": "MI_v_1.mp4",
+    "summary": "In the video, a man and a woman are seen walking together on a hillside at sunset. The man is wearing a white shirt and black pants, while the woman is dressed in a yellow dress. They are walking towards the camera, and the man is leading the way. As they walk, they pass by a bench where a dog is sitting. The dog is brown and black in color and appears to be watching them. The setting is a hillside with trees and buildings in the background, and the sky is a beautiful orange color. The man and woman continue walking until they reach the camera, and the man turns to look at the woman. The woman then turns to look at the camera, and they both smile. The man then turns to look at the dog, and the dog looks up at the man. The man and woman then continue walking away from the camera.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 15.22,
+    "generation_time_s": 4.8
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Moderate_interactions",
+    "video_name": "MI_v_2.mp4",
+    "summary": "In the video, a man and a woman are seen dancing on a hillside at sunset. The woman is wearing a yellow dress and the man is wearing a white shirt and black pants. They are dancing in a romantic and intimate manner, with the woman's dress flowing in the wind as they move. The man leads the dance, and the woman follows his lead. The setting is a hillside with a city skyline in the background, and the sun is setting, casting a warm glow over the scene. The man starts by leading the woman in a spin, and then they move in a circular motion, with the woman's dress flowing in the wind. The man then leads the woman in a twirl, and they end the dance with a final spin. The woman's dress is the only object of significance in the video, and there are no other animals or people present. The video captures the beauty of the sunset and the romantic atmosphere of the dance.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 50.29,
+    "generation_time_s": 5.3
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Moderate_interactions",
+    "video_name": "MI_v_3.mp4",
+    "summary": "In the video, a man and a woman are seen walking together on a street at sunset. The woman is wearing a yellow dress and the man is wearing a white shirt. They are holding hands and walking in the same direction. As they walk, the woman looks back at the man and smiles. They reach a bench where the woman sits down and the man stands beside her. The woman then takes out her phone and starts talking on it. The man watches her as she talks. The woman finishes her call and puts her phone away. The man then takes out his phone and starts talking on it. The woman looks at the man and smiles. The man finishes his call and puts his phone away. The woman then takes out her phone again and starts talking on it. The man watches her as she talks. The woman finishes her call and puts her phone away. The man then takes out his phone and starts talking on it. The woman looks at the man and smiles. The man finishes his call and puts his phone away. The woman takes out her phone and starts talking on it. The man watches her as she talks. The woman finishes her call and puts her phone away. The man then takes out his phone and starts talking on it. The woman looks at the man and smiles. The man finishes his call and puts his phone away. The woman takes out her phone and starts talking on it. The man watches her as she talks. The woman finishes her call and puts her phone away. The man takes out his phone and starts talking on it. The woman looks at the man and smiles. The man finishes his call and puts his phone away. The woman takes out her phone and starts talking on it. The man watches her as she talks. The woman finishes her call and puts her phone away. The man takes out his phone and starts talking on it. The woman looks at the man and smiles. The man finishes his call and puts his phone away. The woman takes out her phone and starts talking on it. The man watches her as she talks. The woman finishes her call and puts her phone away. The man takes out his phone and starts talking on it. The woman looks at the man and smiles. The man finishes his call and puts his phone away. The woman takes out her phone and starts talking on it. The man watch",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 45.45,
+    "generation_time_s": 12.0
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_1.mp4",
+    "summary": "The video features a lion and a hyena in a forest setting. The lion, with a fierce expression, is standing on all fours and appears to be roaring, while the hyena is lying on the ground, also on all fours. The lion is the main focus of the video, and it is positioned in the center of the frame. The hyena is on the right side of the frame, and it seems to be in a submissive position, possibly indicating that the lion is the dominant animal in this scenario. The background is filled with trees and foliage, suggesting a natural, wild environment. The lion's roar is the most prominent sound in the video, and it appears to be the only sound. The video seems to capture a moment of dominance or territorial display by the lion, with the hyena possibly being a subordinate. The overall scene is a depiction of wildlife in a natural setting, with the lion and hyena being the main characters.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 66.89,
+    "generation_time_s": 5.4
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_2.mp4",
+    "summary": "The video features a group of animals, including a lion, a hyena, a monkey, and a bird, in a jungle setting. The lion is seen walking away from the camera, while the hyena is lying down. The monkey is sitting on the lion's back, and the bird is perched on the lion's head. The scene then shifts to a close-up of the monkey, who is now on the ground, and the bird is still on the lion's head. The lion is now standing, and the hyena is lying down again. The monkey is still on the lion's back, and the bird is still on the lion's head. The lion is walking away from the camera again, and the hyena is lying down once more. The monkey is still on the lion's back, and the bird is still on the lion's head. The lion is walking away from the camera, and the hyena is lying down for the final time. The monkey is still on the lion's back, and the bird is still on the lion's head.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 61.05,
+    "generation_time_s": 6.5
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_3.mp4",
+    "summary": "The video features a group of animals, including a lion, a zebra, a hyena, and a bird, in a natural setting with a rocky landscape and a clear sky. The lion is the main focus, and it is seen walking towards the camera with a determined look. The zebra is also present, and it is running away from the lion. The hyena is also present, and it is chasing the zebra. The bird is flying in the sky, and it is captured in mid-flight. The scene is set in a rocky landscape with a clear sky, and the animals are in various positions. The lion is walking towards the camera, the zebra is running away, the hyena is chasing the zebra, and the bird is flying in the sky. The video captures the animals in their natural habitat, and the lion is the main character, with the zebra and hyena as secondary characters. The bird is a minor character, and it is captured in mid-flight. The setting is a rocky landscape with a clear sky, and the animals are in different positions, with the lion walking towards the camera, the zebra running away, and the hyena chasing the zebra.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 36.7,
+    "generation_time_s": 8.6
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_4.mp4",
+    "summary": "In the video, we see a lion and a bird in a rocky outdoor setting. The lion is standing on the left side of the frame, looking angry and ready to attack. The bird is on the right side, looking scared and trying to escape. The lion's mouth is open, showing its teeth, and it's about to pounce on the bird. The bird is in mid-flight, trying to avoid the lion's attack. The lion's fur is brown, and it has a mane, while the bird is small and brown with a red beak. The background is rocky and barren, with no other objects or people visible. The lion's body language and the bird's flight suggest a tense and dramatic moment, as the lion is about to catch the bird.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 69.35,
+    "generation_time_s": 5.3
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_5.mp4",
+    "summary": "In the video, we see a group of people dressed in costumes, possibly representing a school or a group of friends, standing on a grassy hillside. They are waving their wands in the air, possibly performing a spell or a magic trick. The setting appears to be a fantasy or medieval-themed event, with a castle in the background and a large, round, wooden sign with the number 10 on it. The people are engaged in a lively and energetic activity, with some of them holding wands and others cheering. The atmosphere is festive and joyful, with the group seemingly enjoying themselves. The costumes are colorful and varied, with some wearing hats and others wearing robes. The scene is lively and full of energy, with the people appearing to be in a celebratory mood.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 43.08,
+    "generation_time_s": 6.3
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_6.mp4",
+    "summary": "In the video, we see a group of people dressed in wizard robes and hats, standing on a grassy field. One of them is holding a broomstick, and they all seem to be engaged in a conversation. Suddenly, a group of centaurs appear, and they start running around the field, causing the wizards to scatter and run away. The centaurs continue to chase them, and the wizards eventually reach a chest, where they open it and find a map inside. The wizards then use the map to navigate to a different location.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 114.22,
+    "generation_time_s": 3.9
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_7.mp4",
+    "summary": "In the video, we see a group of people dressed in wizard costumes, standing on a grassy field. One of them is holding a wand and appears to be casting a spell, while the others are watching. Suddenly, a large dragon appears and starts attacking the wizards, causing chaos and confusion. The wizards try to defend themselves, but the dragon is too powerful and they are overwhelmed. The scene is filled with action and tension as the wizards try to escape the dragon's wrath. The costumes are detailed and colorful, with the wizards wearing robes and hats, and the dragon is a fierce creature with sharp teeth and wings. The setting is a lush green field with trees in the background, and the sky is clear and blue. The events happen quickly, from the wizards' arrival to the dragon's attack, creating a sense of urgency and excitement.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 288.4,
+    "generation_time_s": 6.0
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_8.mp4",
+    "summary": "In the video, we see a group of people playing a game of Quidditch on a grassy field. The players are dressed in colorful costumes, with one person wearing a green shirt and another wearing a red shirt. The game involves flying a ball on a broomstick, and the players are seen running around the field, trying to catch the ball. The setting is a lush green field with a castle in the background, and the sky is clear and blue. The game starts with the players running around the field, and then we see a person in a red shirt catching the ball and throwing it to another player. The game continues with the players running around and trying to catch the ball. The video ends with the players still playing the game.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 86.53,
+    "generation_time_s": 4.3
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_9.mp4",
+    "summary": "In the video, we see a group of people dressed in costumes, with one person riding a horse and another person on a unicycle. The person on the unicycle is holding a sign that reads \"Dumbledore's Army.\" The scene appears to be set in a park or a similar outdoor area with trees and a clear sky in the background. The person on the horse is holding a sword and seems to be in a defensive stance, while the person on the unicycle is riding towards them. The person on the horse is wearing a green jacket and a hat, while the person on the unicycle is wearing a red jacket and a hat. The person on the unicycle is also holding a sword. The scene is dynamic and full of action, with the person on the unicycle approaching the person on the horse, and the person on the horse holding the sword ready to defend. The setting is vibrant and colorful, with the costumes adding to the excitement of the scene.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 50.0,
+    "generation_time_s": 5.7
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_10.mp4",
+    "summary": "In the video, we see a group of people dressed in wizard robes, standing in a room with stone walls and a stone floor. One of the wizards is speaking to the camera while the others are standing around, and a large dragon is lying on the floor behind them. The wizards are engaged in a conversation, and one of them is pointing at the dragon. The dragon appears to be in a relaxed state, lying down and not moving. The room has a medieval-style design, with stone walls and a stone floor, and the wizards are dressed in robes that resemble those worn by characters from the Harry Potter series. The wizards are standing in a line, with one of them speaking to the camera and the others looking on. The dragon is a significant object in the scene, lying on the floor behind the wizards, and it seems to be in a calm state. The setting is a room with a stone design, and the wizards are dressed in robes that are reminiscent of the characters from the Harry Potter series. The dragon is a large, relaxed animal lying on the floor, and the wizards are engaged in a conversation.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 99.33,
+    "generation_time_s": 6.4
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_11.mp4",
+    "summary": "In the video, we see a group of people in a room with a large stone archway in the background. One person is standing in front of a sink, while another person is standing in front of a door. The person in front of the sink is wearing a black shirt and has their back to the camera. The person in front of the door is wearing a black robe and has their back to the camera as well. Suddenly, a large stone gargoyle statue falls from the ceiling and crashes into the person in the black robe, knocking them to the ground. The person in the black shirt turns around and runs away in fear. The gargoyle statue appears to be made of stone and is quite large, with a detailed design that resembles a mythical creature. The room has a medieval or ancient feel to it, with stone walls and a high ceiling. The people seem to be in a state of panic or shock after the incident with the gargoyle.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 66.55,
+    "generation_time_s": 5.3
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_12.mp4",
+    "summary": "In the video, we see a group of people in a room with a large, gray, stone-like creature that appears to be a monster. The creature is standing up and has a large, gray, stone-like body with a human-like face. It is holding a young boy in its arms, who is wearing a black robe and a white collar. The boy is looking up at the creature with a surprised expression on his face. Another boy is standing nearby, wearing a red robe and a white collar, and he is looking at the camera with a concerned expression. The room has a stone wall and a window with a blue light shining through it. The creature is moving towards the window, and the boy in the red robe is trying to get away from it. The boy in the black robe is being held by the creature, and the boy in the red robe is trying to help him escape. The creature is moving slowly towards the window, and the boy in the red robe is running away from it.",
+    "model": "llava-hf/LLaVA-NeXT-Video-7B-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 56.42,
+    "generation_time_s": 5.6
+  }
+]

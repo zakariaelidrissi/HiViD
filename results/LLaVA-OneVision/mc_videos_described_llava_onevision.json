@@ -1,0 +1,167 @@
+[
+  {
+    "video_category": "MC",
+    "sub_category": "Moderate_interactions",
+    "video_name": "MI_v_1.mp4",
+    "summary": "The video begins with a man and a woman walking hand in hand along a paved path at dusk. The man is dressed in a white shirt, dark pants, and a dark tie, while the woman is wearing a yellow dress. They are set against a stunning backdrop of a cityscape at sunset, with the sky transitioning from warm orange to deep purple hues. The city lights start to twinkle as the sun sets, and the couple continues to walk, enjoying the view. The scene develops as the couple walks further along the path, with the city lights becoming more prominent. The man and woman are seen walking side by side, with the man occasionally glancing at the woman. The video wraps up with the couple standing still, looking out over the city. The city lights are now more pronounced, and the sky has darkened to a deep purple. The couple appears to be in a moment of reflection or conversation, with the man occasionally turning to look at the woman.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 15.22,
+    "generation_time_s": 5.3
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Moderate_interactions",
+    "video_name": "MI_v_2.mp4",
+    "summary": "The video begins with a breathtaking view of a cityscape at sunset, with the sky transitioning from warm orange to deep purple hues. A man and a woman are standing on a hill overlooking the city, with the woman in a yellow dress and the man in a white shirt and dark pants. They are holding hands and looking out at the city. The scene then shifts to a close-up of the man and woman standing together, with the city lights twinkling in the background. The woman starts to dance, twirling and moving energetically, while the man watches her. The camera follows their movements as they dance together, with the city lights and the sunset in the background. The video continues with the man and woman dancing together on the hill, with the city lights and the sunset still visible in the background. The woman twirls and moves energetically, while the man watches her. The camera follows their movements as they dance together, with the city lights and the sunset in the background. The video wraps up with the man and woman still dancing together, with the city lights and the sunset still visible in the background.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 50.29,
+    "generation_time_s": 6.0
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Moderate_interactions",
+    "video_name": "MI_v_3.mp4",
+    "summary": "The video begins with a man and a woman dancing together on a road at dusk. The woman is wearing a yellow dress and black heels, while the man is dressed in a white shirt and dark pants. They are surrounded by a cityscape in the background, with the sky transitioning from blue to purple hues. The scene is set against a backdrop of trees and a bench, with the city lights starting to appear. The couple dances energetically, moving closer to the camera and then further away, with the woman twirling and the man leading the dance. The scene then shifts to a close-up of the man and woman standing on the same road, facing each other. The woman is now holding a red bag and a phone, while the man is holding a black jacket. The cityscape and the setting remain the same, with the sky still transitioning from blue to purple. The woman appears to be talking on the phone, while the man stands beside her, holding the jacket. The video concludes with the woman still on the phone and the man standing beside her, both looking towards the cityscape.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 45.45,
+    "generation_time_s": 5.8
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_1.mp4",
+    "summary": "The video begins with two lions in a cave, one with a red mane and the other with a black mane. The lion with the red mane stands tall, while the one with the black mane sits down. The scene transitions to a close-up of the lion with the red mane, who appears to be in a state of distress or sadness. The lion with the black mane then stands up and walks towards the cave entrance, with the lion with the red mane following closely behind. The scene shifts to a close-up of the lion with the black mane, who is seen with a bandage on his head and a concerned look on his face. The lion with the red mane approaches him, and they seem to be in a tense moment. The lion with the black mane then stands up and looks around, while the lion with the red mane remains seated. The scene transitions to a close-up of the lion with the black mane, who is seen with a bandage on his head and a concerned look on his face. The lion with the red mane approaches him, and they seem to be in a tense moment. The lion with the black mane then stands up and looks around, while the lion with the red mane remains seated. The scene transitions to a close-up of the lion with the black mane, who is seen with a bandage on his head and a concerned look on his face. The lion with the red mane approaches him, and they seem to be in a tense moment. The lion with the black mane then stands up and looks around, while the lion with the red mane remains seated. The scene transitions to a close-up of the lion with the black mane, who is seen with a bandage on his head and a concerned look on his face. The lion with the red mane approaches him, and they seem to be in a tense moment. The lion with the black mane then stands up and looks around, while the lion with the red mane remains seated. The scene transitions to a close-up of the lion with the black mane, who is seen with a bandage on his head and a concerned look on his face. The lion with the red mane approaches him, and they seem to be in a tense moment. The lion with the black mane then stands up and looks around, while the lion with the red mane remains seated. The scene transitions to a close-up of the lion with the black mane, who is seen with a bandage on his head and a concerned look on his face. The lion with the red mane approaches him",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 66.89,
+    "generation_time_s": 14.8
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_2.mp4",
+    "summary": "The video begins with a lioness lying on the ground in a rocky area, holding a small cub in her arms. The scene transitions to a close-up of the cub being held by the lioness, with a baboon in the background. The cub is then shown lying on the lioness's chest, with the baboon still in the background. The scene shifts to a close-up of the baboon holding a red object, with the cub lying on the lioness's chest in the foreground. The baboon then holds the red object up to the cub's face, and the cub appears to be enjoying it. The scene transitions to a view of a rocky cliff with a small green area at the bottom, where a group of animals is gathered. The scene then shows a close-up of the lion's paw, followed by a view of the lion and the lioness standing on the rocky cliff, looking out over the gathering of animals. The video concludes with a view of the baboon standing on the rocky cliff, holding the red object up in the air, with the lion and the lioness standing nearby.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 61.05,
+    "generation_time_s": 7.0
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_3.mp4",
+    "summary": "The video begins with a scene of a group of monkeys on a cliff, reaching out towards a zebra. The scene transitions to a close-up of a baby lion being held by a black bird, with the text 'الرخاء' (the pride) appearing on the screen. The baby lion is then lifted into the air by the black bird, and the text 'الرخاء' (the pride) appears again. The baby lion is shown from different angles, including a side view and a back view, with the text 'الرخاء' (the pride) appearing in Arabic. The scene then shows a herd of zebras running away from a group of elephants, with the text 'الرخاء' (the pride) appearing in Arabic. The video continues with a scene of a herd of zebras and elephants running away from a group of elephants, with the text 'الرخاء' (the pride) appearing in Arabic. The scene then shows a giraffe and an elephant standing on a cliff, with the text 'الرخاء' (the pride) appearing in Arabic. The video concludes with a scene of a lion and a bird standing on a cliff, with the text 'الرخاء' (the pride) appearing in Arabic. The scene then shows a wide view of the savannah with the sun setting, and the text 'الرخاء' (the pride) appearing in Arabic.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 36.7,
+    "generation_time_s": 8.9
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_4.mp4",
+    "summary": "The video begins with a small gray mouse standing in a dark, rocky cave. The scene transitions to a close-up of a lion's paw holding the mouse, with the lion's face visible in the background. The mouse is then shown being held aloft by the lion's paw, and the lion appears to be in a state of distress or sadness. The scene shifts to a close-up of a blue bird with a red beak, standing in the same cave. The bird is shown with a concerned expression, and the text 'البومة' (the nest) appears on the screen. The bird then speaks, and the text 'البومة' (the nest) appears again. The scene transitions to a close-up of the lion's face, looking sad and contemplative. The text 'البومة' (the nest) appears again, followed by 'البومة' (the nest) and 'البومة' (the nest) appearing in succession. The scene then shows the lion lying down in the cave, with the mouse standing nearby. The text 'البومة' (the nest) appears again, followed by 'البومة' (the nest) and 'البومة' (the nest) appearing in succession. The scene transitions to a close-up of the lion's face, looking sad and contemplative. The text 'البومة' (the nest) appears again, followed by 'البومة' (the nest) and 'البومة' (the nest) appearing in succession. The scene then shows the lion standing in the cave, looking up at the blue bird with a concerned expression. The text 'البومة' (the nest) appears again, followed by 'البومة' (the nest) and 'البومة' (the nest) appearing in succession. The scene transitions to a close-up of the lion's face, looking sad and contemplative. The text 'البومة' (the nest) appears again, followed by 'البومة' (the nest) and 'البومة' (the nest) appearing in succession. The scene then shows the lion standing in the cave, looking up at the blue bird with a concerned expression. The text 'البومة' (the nest) appears again, followed by 'البومة' (the nest) and 'البومة' (the nest) appearing in succession. The scene transitions to a close-up of the lion's face, looking sad and contemplative.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 69.35,
+    "generation_time_s": 13.0
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_5.mp4",
+    "summary": "The video begins with a scene of a person in a red robe holding a broomstick, standing in front of a large, ornate structure with a green and blue pattern. The background features a lush green landscape with mountains. The scene transitions to two individuals in green robes flying on broomsticks against a backdrop of a clear sky and distant mountains. The camera then shifts to a circular window framing a view of a person in a red robe standing on a hill with a green landscape and mountains in the background. The scene continues with a person in a red robe flying on a broomstick, followed by a close-up of a person in a green robe holding a broomstick. The video then shows a group of people in green and red robes cheering and waving their arms. The camera then shifts to a close-up of a person in a green robe holding a broomstick, followed by a scene of a group of people in green and red robes standing in front of a large wooden structure with a sign that reads 'Slytherin' in gold letters. The video concludes with a close-up of the 'Slytherin' sign, with the text '101' and '102' in Arabic below it.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 43.08,
+    "generation_time_s": 6.7
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_6.mp4",
+    "summary": "The video begins with a young boy with glasses and a red and yellow striped sweater, standing in a dimly lit room with wooden walls. He is surrounded by other students in similar attire, including a girl with long hair and a boy in a red robe. The scene transitions to a group of students in red robes and yellow ties, walking through a dimly lit corridor with wooden walls and a high ceiling. The students are holding brooms and appear to be preparing for a flying lesson. The narrative continues with the young boy looking around in the same dimly lit room, with the text 'الرجل: أه, أه, أه' (The man: Ah, ah, ah) appearing on the screen. The scene then shifts to a group of students in green and white striped robes, laughing and cheering in a grassy area. The video progresses to show a close-up of a large, ornate golden snitch flying through the air against a backdrop of mountains and trees. The scene then transitions to a group of students in red and yellow striped robes, flying on brooms in a grassy field with mountains in the background. The video concludes with a close-up of a large, ornate golden snitch flying through the air, with the text 'الرجل: أه, أه, أه' (The man: Ah, ah, ah) appearing on the screen again.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 114.22,
+    "generation_time_s": 7.5
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_7.mp4",
+    "summary": "The video begins with a young boy with glasses and a red and gold uniform, standing in a group of students in similar uniforms. The scene transitions to a wider view of the field, revealing the presence of other students and the castle in the background. The boy is then seen running towards a flying broomstick on the field. The scene shifts to a close-up of the boy on the broomstick, soaring through the air. The boy is then seen flying over the field, with other students in green and black uniforms in the background. The video continues with the boy flying over the field, with other students in green and black uniforms in the background. The scene transitions to a close-up of the Gryffindor and Slytherin banners, with the numbers '0' and '0' displayed below them. The video concludes with a view of the castle and the surrounding landscape, with the banners of the houses still visible in the background.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 288.4,
+    "generation_time_s": 5.3
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_8.mp4",
+    "summary": "The video begins with a blurred scene of a person in a red and white outfit, possibly flying or jumping, against a backdrop of a clear blue sky with clouds. The scene transitions to a person in a black and white outfit sitting on the ground, with a broomstick and a wooden box nearby, suggesting a magical setting. The person is then seen flying on a broomstick, soaring over a green field with a castle in the background, indicating a magical or fantasy setting. The scene shifts to a close-up of a person in a green outfit, followed by a scene where a person in a red and yellow outfit is seen flying on a broomstick, with a castle and mountains in the background. The video continues with a person in a green outfit flying on a broomstick, with a castle and mountains in the background, and then transitions to a scene where a person in a green outfit is seen flying on a broomstick, with a castle and mountains in the background. The video concludes with a close-up of a person in a green outfit, followed by a scene where a person in a red and yellow outfit is seen flying on a broomstick, with a castle and mountains in the background.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 86.53,
+    "generation_time_s": 6.6
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_9.mp4",
+    "summary": "The video begins with a close-up of a large circular object, possibly a mirror or a shield, set against a backdrop of lush greenery and rolling hills. The scene transitions to a group of people dressed in medieval-style clothing, including a person in a red cloak and another in a green cloak, standing near tall, ornate towers with checkered patterns. The person in the red cloak is seen flying on a broomstick, soaring through the air with the circular object in the foreground. The scene then shifts to a group of people in green and red robes, flying on broomsticks and performing aerial maneuvers. The camera angle changes to show a close-up of the circular object against the greenery and hills. The video continues with a close-up of a person in a green robe flying on a broomstick, followed by a view of the circular object against the greenery and hills. The scene transitions to a group of people in green and red robes flying on broomsticks and performing aerial maneuvers. The camera angle changes to show a close-up of a person in a green robe flying on a broomstick, followed by a view of the circular object against the greenery and hills. The video concludes with a group of people in green and red robes flying on broomsticks and performing aerial maneuvers, with a person in a green robe flying in the foreground and another person in a red robe flying in the background.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 50.0,
+    "generation_time_s": 7.6
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_10.mp4",
+    "summary": "The video begins with a young boy with red hair wearing a black school uniform with a Gryffindor crest, standing in a misty room with white tiled walls and a green stripe running along the bottom. The scene transitions to a different room with a blue door and a figure in a dark robe standing in the background. The boy is then seen standing next to another boy with glasses and a similar uniform, both looking at something off-screen. The boy with red hair is shown standing in the same room, looking down at something in his hands. The scene then shifts to a young girl with long brown hair wearing a black school uniform with a Gryffindor crest, standing in a room with white tiled walls and a green stripe running along the bottom. She is seen walking towards the camera, smiling. The video continues with the boy with red hair and the boy with glasses standing in the same room, looking at something off-screen. The scene transitions to a woman wearing a green robe and a large black hat, standing in a room with white tiled walls and a green stripe running along the bottom. The woman is seen speaking, and the scene shifts to a close-up of her face. The video concludes with the woman standing in the same room, looking at something off-screen, with the boy with red hair and the boy with glasses still in the background.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 99.33,
+    "generation_time_s": 7.3
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_11.mp4",
+    "summary": "The video begins with a view of a dark, medieval-style corridor with stone walls and arches, illuminated by a single light source. A person with long hair is seen in the foreground, appearing distressed and covering their face with their hand. The scene transitions to a large, green, muscular creature with a brown outfit standing in a dimly lit room with stone walls and a few lit candles. The creature is then shown in a different room with white tiled walls and sinks, where the person with long hair is seen walking towards the creature. The person is then shown lying on the ground, covered by debris, with the creature standing over them. The scene shifts to a room with blue doors and a person in a dark outfit lying on the ground, with another person in a dark outfit standing nearby. The person in the dark outfit is then seen lying on the ground, covered by debris, with the person in the dark outfit standing nearby. The final scene shows the person in the dark outfit standing in a room with stone walls and a large window, while the large green creature is seen in the background. The person in the dark outfit is then shown lying on the ground, covered by debris, with the person in the dark outfit standing nearby. The video concludes with the person in the dark outfit standing in a room with stone walls and a large window, while the large green creature is seen in the background.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 66.55,
+    "generation_time_s": 7.4
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_12.mp4",
+    "summary": "The video begins with a person with long hair climbing down a pipe in a dimly lit room filled with various pipes and equipment. The scene transitions to a person in a dark outfit riding a horse, followed by a close-up of a person's face, possibly in a state of shock or surprise. The narrative continues with a person in a dark outfit riding a horse, then a close-up of a person's face, possibly in a state of shock or surprise. The scene shifts to a person in a dark outfit riding a horse, followed by a close-up of a person's face, possibly in a state of shock or surprise. The video then shows a person in a dark outfit riding a horse, followed by a close-up of a person's face, possibly in a state of shock or surprise. The scene transitions to a person in a dark outfit riding a horse, followed by a close-up of a person's face, possibly in a state of shock or surprise. The video concludes with a person in a dark outfit riding a horse, followed by a close-up of a person's face, possibly in a state of shock or surprise.",
+    "model": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 56.42,
+    "generation_time_s": 6.0
+  }
+]

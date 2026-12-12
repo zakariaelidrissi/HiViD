@@ -1,0 +1,112 @@
+[
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_1.mp4",
+    "summary": "The video begins with a title screen displaying \"Sheppard Pratt Mindful Minutes\" alongside a QR code and the name Jeffrey LaPratt, PsyD. The scene transitions to a man named Jeffrey LaPratt, PsyD, who is seated indoors against a plain background. He is wearing glasses and a green polo shirt. Throughout the video, he speaks directly to the camera, likely providing information or guidance related to mindfulness practices. The setting appears to be a professional environment, possibly an office or a studio, as indicated by the simple decor and the presence of a plant in the corner. The video maintains a consistent focus on Jeffrey LaPratt, emphasizing his role as the speaker and the subject matter of the content.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 45.08,
+    "generation_time_s": 6.4
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_2.mp4",
+    "summary": "The video captures a lively scene at an outdoor playground during what appears to be late afternoon, judging by the warm lighting. The setting is a sandy area with a few scattered trees providing some shade. In the background, there are playground structures and a few adults and children walking around or sitting on the ground.\n\nA young child, dressed in a light-colored jacket adorned with small patterns, is the main focus. She is holding a soccer ball and appears to be preparing to kick it. As she takes a few steps forward, she looks up towards the camera, her expression curious and engaged. She then bends down slightly, possibly to adjust her stance or pick something up, before continuing to walk towards the camera. The child's movements are slow and deliberate, suggesting she might be learning or practicing her soccer skills. The background activity remains constant, with other children and adults moving about, adding to the bustling atmosphere of the playground.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 31.12,
+    "generation_time_s": 6.4
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_3.mp4",
+    "summary": "The video captures a young child with curly hair, dressed in a dark blue long-sleeve shirt and patterned pants, holding a doll with red hair and a pink outfit. The child is indoors, standing on a light-colored floor near a red and white striped couch. The background includes a wooden shelf with various items and a glass door with a decorative pattern.\n\nInitially, the child is seen holding the doll close to their chest, looking at it with a curious expression. They then turn around, walking away from the camera while still holding the doll. As they move, the camera follows them, capturing their back as they walk towards the couch. The child continues to hold the doll securely as they approach the couch, eventually sitting down on it. The video ends with the child seated on the couch, still holding the doll, appearing content and engaged with their play.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 32.34,
+    "generation_time_s": 6.2
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_4.mp4",
+    "summary": "The video captures a lively scene featuring a young child in a playful environment. The child, dressed in a light-colored outfit with a blue collar, is seen running energetically across a tiled floor. The camera follows the child closely, capturing their joyful movements as they dash past various objects scattered on the floor, including a red toy car and a yellow object that resembles a toy. The background reveals a cozy indoor setting with wooden furniture and a red curtain, suggesting a home or playroom. As the child runs, the camera occasionally blurs due to the rapid movement, emphasizing the dynamic and carefree nature of the scene. The child's laughter and the playful atmosphere convey a sense of innocent fun and exploration.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 22.13,
+    "generation_time_s": 5.4
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_5.mp4",
+    "summary": "The video begins with a close-up shot of a cluttered floor, featuring various items scattered around, including a pink toy scooter, colorful paper cutouts, and other miscellaneous objects. The scene then transitions to a child sitting at a desk, engrossed in using a laptop computer. The child, dressed in a pink sweater, is seated on a white chair with a mesh backrest. The desk is equipped with multiple monitors, a keyboard, and a mouse, suggesting a workspace or study area. The child's hands are actively engaged with the keyboard, indicating they are either typing or navigating through the computer. The background includes a wooden desk surface and a wall-mounted light fixture, contributing to the indoor setting. The overall atmosphere suggests a focused and productive environment, with the child deeply involved in their activity on the laptop.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 42.5,
+    "generation_time_s": 5.9
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_6.mp4",
+    "summary": "The video captures a young child playing with a soccer ball on a concrete surface near a chain-link fence. The child, dressed in light-colored clothing, is seen kicking the ball and then running after it. As the child runs, the camera follows, showing the surrounding environment, including a grassy area behind the fence and some parked vehicles in the background. The child continues to play, moving back and forth across the concrete path, occasionally stopping to hold the ball or look around. The scene suggests a casual, outdoor setting, likely a park or a recreational area, where the child is enjoying a playful moment.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 28.43,
+    "generation_time_s": 4.9
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_7.mp4",
+    "summary": "The video begins with a close-up shot of a camera screen displaying a scene where a person is walking through a garden. The camera settings are visible on the screen, indicating a frame rate of 24 fps, an aperture of f/2.8, and a shutter speed of 180°. The scene transitions to a man sitting at a table in a dimly lit room, explaining something while gesturing with his hands. The background features shelves with plants and a lamp, creating a cozy atmosphere. The video then cuts back to the camera screen showing the same person walking through the garden, now with a QR code displayed in the bottom left corner of the screen. The final segment shows a hand pointing at the camera's interface, highlighting specific settings such as \"Focus Peaking,\" \"Frame Guides,\" and \"Colored Lines.\" The video concludes with a detailed view of the camera's settings menu, emphasizing the technical aspects of filming.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 53.25,
+    "generation_time_s": 8.0
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_8.mp4",
+    "summary": "The video begins with an animated character resembling Wolverine from the X-Men series, depicted with glowing blue eyes and sharp claws extended, set against a dark background. This scene quickly transitions to a man sitting at a table in a dimly lit room, engaging directly with the camera. He gestures with his hands as he speaks, likely explaining or demonstrating something. The background features shelves with plants and a desk lamp, creating a cozy and focused atmosphere.\n\nNext, the video shifts to a close-up of a camera screen displaying a person's face, suggesting that the man is recording or reviewing footage. The camera is mounted on a tripod, indicating a professional setup for filming or photography. The final scene returns to the man at the table, continuing his explanation or discussion, maintaining the same setting and lighting as before. Throughout the video, a QR code appears in the bottom left corner, hinting at additional content or a call to action for viewers.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 52.33,
+    "generation_time_s": 7.7
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_9.mp4",
+    "summary": "The video begins with a man sitting at a table in a dimly lit room, illuminated by a soft light from a lamp on his right and a spotlight from above. He is wearing a gray t-shirt with a graphic design on it and has long hair and a beard. The background features shelves with small plants and decorative items. The man gestures with his hands as he speaks, holding a remote control in his right hand. A QR code is visible in the bottom left corner of the screen.\n\nThe scene then transitions to a professional film set where a camera is mounted on a dolly, ready for filming. The camera setup includes various equipment such as a monitor, lights, and cables, indicating a high-tech production environment. The setting appears to be indoors, possibly a studio or a controlled environment designed for filming.\n\nNext, the video shifts to an outdoor beach scene during sunset. The sky is painted with hues of orange and pink, casting a warm glow over the sandy shore. A person dressed in dark clothing is seen walking along the beach, carrying a camera mounted on a tripod. The camera captures the serene beauty of the beach, with waves gently lapping against the shore and the horizon stretching into the distance.\n\nFinally, the video returns to the initial indoor setting with the man at the table. He continues to speak and gesture, maintaining the same setup and lighting conditions as before. The QR code remains in the bottom left corner throughout the video.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 20.71,
+    "generation_time_s": 10.5
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_10.mp4",
+    "summary": "The video features a young child lying on their back on a patterned rug with a checkered design. The child is wearing a yellow outfit adorned with colorful patterns resembling leaves or flowers. They are holding a small toy, possibly a stuffed animal, in their hands. The child appears to be engaged in play, moving their arms and legs slightly as if interacting with the toy. The background includes a blue mat and part of a green curtain, suggesting an indoor setting, likely a home environment. The text overlay in Arabic humorously suggests that the child has taken something from their food, adding a playful tone to the scene.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 9.27,
+    "generation_time_s": 5.6
+  },
+  {
+    "video_category": "EC",
+    "video_name": "EC_v_11.mp4",
+    "summary": "The video begins with a man lying on a park bench, appearing to be asleep or unconscious. He is dressed in a light-colored jacket and has a bag placed beside him. The scene then transitions to a man in a suit standing outdoors, speaking directly to the camera. He gestures with his hands as he talks, emphasizing his points. The next sequence shows a close-up of a hand holding a coin, followed by a shot of a person holding a lottery ticket, suggesting a sense of anticipation or excitement. The final frame captures a man in a park, holding a bag of food, possibly indicating a charitable act or a moment of giving. Throughout the video, the setting alternates between an outdoor park environment and a more formal, possibly professional setting where the man in the suit addresses the audience.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 92.88,
+    "generation_time_s": 5.8
+  }
+]

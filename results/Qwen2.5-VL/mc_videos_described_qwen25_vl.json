@@ -1,0 +1,167 @@
+[
+  {
+    "video_category": "MC",
+    "sub_category": "Moderate_interactions",
+    "video_name": "MI_v_1.mp4",
+    "summary": "The video opens with a serene scene at dusk, featuring a man and a woman walking hand-in-hand along a paved path that overlooks a sprawling cityscape. The sky is painted with hues of deep blue and purple, transitioning into a lighter pink near the horizon, suggesting the time is either early morning or late evening. The couple, dressed elegantly—the man in a light blue shirt and dark trousers, and the woman in a vibrant yellow dress—walk together, their figures silhouetted against the glowing backdrop of the city lights below. They pause briefly to admire the view, standing close as they take in the breathtaking panorama of illuminated buildings and distant hills. The camera captures them from behind, emphasizing their shared moment of tranquility and connection amidst the vast urban landscape.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 15.22,
+    "generation_time_s": 5.7
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Moderate_interactions",
+    "video_name": "MI_v_2.mp4",
+    "summary": "The video opens with a serene sunset scene overlooking a cityscape, where two individuals are seen walking hand-in-hand along a path. The woman is dressed in a vibrant yellow dress, while the man wears a white shirt and dark trousers. They stroll leisurely, enjoying the tranquil evening atmosphere. As they continue their walk, the camera captures them from various angles, highlighting their relaxed and intimate interaction. The background features a mix of urban lights and distant mountains, creating a picturesque backdrop. The video concludes with the couple still engaged in their stroll, the city lights twinkling softly in the distance.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 50.29,
+    "generation_time_s": 4.8
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Moderate_interactions",
+    "video_name": "MI_v_3.mp4",
+    "summary": "The video opens with a serene scene at dusk, featuring a man and a woman walking hand-in-hand on a paved area overlooking a cityscape. The sky is painted with hues of purple and pink, transitioning into a darker blue as it meets the horizon. The couple, dressed elegantly—the woman in a flowing yellow dress and the man in a white shirt and dark pants—walk towards a bench situated near a tree. As they approach, the woman turns to face the man, and they engage in a conversation. The man then turns away, walks back towards the bench, and sits down, leaving the woman standing alone. She looks around, appearing contemplative or perhaps waiting for someone else. The setting remains tranquil, with the city lights twinkling below and the natural elements providing a peaceful backdrop.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 45.45,
+    "generation_time_s": 5.8
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_1.mp4",
+    "summary": "The video opens with a scene from \"The Lion King,\" featuring two lions, Simba and Scar, in a rocky, desert-like environment. Simba, the younger lion, appears distressed as he walks alongside Scar, who is holding a bird. The text on the screen suggests a conversation about Simba's role as the next king and his reluctance to take over. As the camera pans, it reveals a third lion, Mufasa, lying on the ground, seemingly injured or dead, with a bird perched on his chest. The scene shifts to a close-up of the bird, which looks concerned. The final frame shows Simba standing alone in the vast savanna, looking contemplative and determined, with the text indicating his resolve to face his destiny despite the challenges ahead.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 66.89,
+    "generation_time_s": 5.8
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_2.mp4",
+    "summary": "The video opens with a tender scene featuring two animated lions. The larger lion, presumably the father, is holding a smaller lion cub close to him, gently cradling the cub's head as if offering comfort or reassurance. The background suggests a natural outdoor setting, possibly a forest or savanna, with trees and foliage visible.\n\nThe scene transitions to a close-up of the father lion, now holding the cub securely in his arms. The cub looks up at the father with a mix of curiosity and affection, nestled comfortably against his chest. The father's expression is protective and loving, emphasizing their bond.\n\nNext, the camera shifts to show the father lion standing proudly on a rocky outcrop, surveying a vast landscape filled with various animals, including giraffes, zebras, and antelopes. The sky is a vibrant blue with scattered clouds, indicating a serene and peaceful environment. The father lion appears to be observing the expansive terrain, perhaps contemplating the future or the responsibilities that lie ahead for his cub.\n\nFinally, the video captures a dynamic moment where the father lion is seen leaping into the air, likely in a display of strength or excitement. The cub, still nestled in his father's arms, looks up at him with awe and admiration. This sequence highlights the father's strength and the cub's admiration, reinforcing the theme of familial love and the passing of wisdom between generations.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 61.05,
+    "generation_time_s": 8.9
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_3.mp4",
+    "summary": "The video opens with a dramatic scene featuring a large, menacing zebra-like creature towering over a group of smaller animals, including zebras and antelopes, who appear to be in a state of fear or awe. The sky is filled with dark clouds, adding to the ominous atmosphere. The scene then transitions to a close-up of a young lion cub being held by a hand, suggesting a moment of care or protection. The next shot shows the same lion cub, now standing on its hind legs, looking up at the sky with a determined expression, indicating a sense of adventure or purpose. The following frame captures a herd of zebras running across a grassy plain under a vibrant sunset sky, conveying a sense of freedom and movement. The final scene depicts a lone figure standing atop a rocky outcrop, overlooking a vast landscape bathed in the warm hues of the setting sun. The figure appears contemplative, possibly reflecting on the journey just witnessed or preparing for the next phase of their adventure. Throughout the video, the scenes transition smoothly, each highlighting different emotions and settings, from fear and awe to determination and freedom.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 36.7,
+    "generation_time_s": 7.5
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_4.mp4",
+    "summary": "The video opens with a small, white mouse with a long tail standing inside a cave, looking around cautiously. The scene then shifts to a large, fierce-looking lion with dark fur and green eyes, who appears to be in a state of distress or anger. He is holding the mouse by its tail, and his expression conveys frustration or annoyance. Next, a bird with a red beak and blue feathers approaches the lion, seemingly trying to intervene or communicate with him. The lion's demeanor changes as he looks at the bird, and another lion, smaller and lighter in color, enters the frame, observing the interaction between the two larger lions. The setting remains within the cave throughout these scenes, emphasizing the confined space and the tension among the characters. The overall atmosphere suggests a conflict or confrontation involving the mouse, the two lions, and the bird, all set against the backdrop of the cave's rugged interior.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 69.35,
+    "generation_time_s": 6.4
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_5.mp4",
+    "summary": "The video opens with a dynamic scene set in a lush, green field surrounded by rolling hills. Two characters, one dressed in a red and yellow uniform and the other in a green and gold uniform, are engaged in a high-energy game of Quidditch. The character in the red and yellow uniform is seen holding a broomstick, preparing to take off into the air, while the character in the green and gold uniform is already airborne, skillfully maneuvering their broom. The camera captures the intensity of the game as the players fly through the air, showcasing their agility and teamwork.\n\nThe scene then transitions to a group of spectators, dressed in various uniforms, cheering enthusiastically for the players. Their expressions convey excitement and support, adding to the lively atmosphere of the match. The camera pans across the crowd, highlighting their reactions and the vibrant energy of the event.\n\nNext, the focus shifts to a close-up of a Quidditch player in a green and gold uniform, who appears to be in mid-flight, possibly attempting to catch the golden snitch. The camera follows his movements, emphasizing the speed and precision required in the sport. The background reveals a scenic view of mountains and trees, enhancing the picturesque setting of the game.\n\nFinally, the video concludes with a shot of a banner reading \"SLYTHERIN,\" indicating the house affiliation of the player or the team. This scene suggests that the game is part of a larger competition or tournament, with Slytherin being one of the houses involved. The overall sequence of events showcases the excitement and camaraderie of a Quidditch match, set against a beautiful natural backdrop.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 43.08,
+    "generation_time_s": 10.1
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_6.mp4",
+    "summary": "The video begins with a scene set in a medieval or fantasy environment, where a group of individuals dressed in period-appropriate attire, including robes and armor, are engaged in what appears to be a ceremonial or ritualistic activity. The setting is indoors, possibly within a castle or a grand hall, characterized by wooden beams and a rustic aesthetic.\n\nThe scene transitions to a dimly lit corridor where two characters, one wearing glasses and a yellow sweater, are walking together. The atmosphere here suggests a sense of urgency or curiosity as they navigate through the corridor, which is lined with wooden panels and has a mysterious ambiance.\n\nNext, the video shifts to an outdoor setting where a group of people, dressed in various costumes, are gathered around a large, circular object resembling a magical portal or gateway. The individuals appear excited and animated, suggesting a celebratory or significant event. The background features lush greenery, indicating that this gathering is taking place in a park or open field.\n\nFollowing this, the video captures a dynamic sports scene, likely a Quidditch match given the presence of flying broomsticks and a goalpost. Players in different colored uniforms are actively participating in the game, with one player in a green uniform making a dramatic leap towards the goal. The scene is vibrant and energetic, capturing the excitement and intensity of the match.\n\nFinally, the video shows a close-up of a person in a black suit with a crest on their chest, standing outdoors amidst greenery. This individual seems to be observing something off-screen, adding a layer of intrigue to the narrative. The overall sequence of scenes moves from a formal, indoor ceremony to a personal moment, then to a lively outdoor celebration, and concludes with a focused, solitary observation, each scene contributing to a rich tapestry of events and emotions.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 114.22,
+    "generation_time_s": 10.7
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_7.mp4",
+    "summary": "The video begins with a close-up shot of a young boy wearing glasses, dressed in a school uniform, suggesting he is a student at Hogwarts School of Witchcraft and Wizardry. The scene transitions to an aerial view of a Quidditch match, where players on broomsticks are engaged in the game. One player, wearing a red jersey, is seen flying towards a ring, likely attempting to score a goal. The camera then shifts to a scoreboard showing the names \"Gryffindor\" and \"Slytherin,\" indicating the two teams competing. The scoreboard displays scores for each team, with Gryffindor leading with 20 points. The final frame captures a dramatic moment as a player in a green jersey is seen flying through the air, possibly after being hit by a bludger or during a high-speed maneuver, adding intensity to the match.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 288.4,
+    "generation_time_s": 6.2
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_8.mp4",
+    "summary": "The video opens with an aerial shot of a person in a blue uniform standing on a grassy field, holding a small object that resembles a quaffle, a ball used in the sport of Quidditch. The scene quickly transitions to a close-up of another individual in a green outfit, who appears to be preparing for action, possibly a player in the same game. The camera then shifts to a dynamic sequence showing players in red and green uniforms engaged in a high-speed chase across a lush, mountainous landscape. One player in a red uniform is seen flying through the air, skillfully maneuvering their broomstick while chasing after a small, round object. The scene captures the intensity and excitement of the game as players navigate through the air, with the backdrop of rolling hills and scattered trees adding to the dramatic atmosphere.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 86.53,
+    "generation_time_s": 5.9
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_9.mp4",
+    "summary": "The video opens with a dynamic scene set in a lush, green outdoor environment, likely a park or a garden, where a group of people dressed in colorful costumes are engaged in an activity involving a large circular frame. One individual in a green outfit is seen running towards the frame, while another person in red attire is positioned nearby, possibly preparing for a game or competition. The scene transitions to a scoreboard displaying the names \"Gryffindor\" and \"Slytherin,\" indicating a sports event or tournament, with scores of 0-2000. This suggests a competitive atmosphere, possibly within a school setting.\n\nNext, the video shifts to a more dramatic and fantastical setting, featuring a character in a green robe flying through the air, holding a staff, against a backdrop of mountains and a clear sky. This scene captures the essence of adventure and magic, hinting at a fantasy world. The character's flight is smooth and graceful, suggesting a sense of freedom and exploration.\n\nFinally, the video concludes with a close-up shot of a character wearing a green hat adorned with a feather, looking directly at the camera. The background is blurred, drawing attention to the character's face and the hat, which adds a personal touch to the narrative. This final scene provides a sense of closure, leaving the viewer with a feeling of connection to the character and the story.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 50.0,
+    "generation_time_s": 9.8
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_10.mp4",
+    "summary": "The video opens with a scene set in a dimly lit, stone-walled corridor, reminiscent of a castle or school. A young boy in a school uniform is seen running through the corridor, his expression one of urgency and fear as he navigates past large, stone statues that seem to be watching him. The atmosphere is tense, suggesting a sense of danger or pursuit.\n\nThe scene then transitions to an outdoor setting where three young boys in school uniforms are engaged in conversation. One of them, wearing glasses, appears to be explaining something important, gesturing with his hands as he speaks. The other two listen attentively, their expressions reflecting curiosity and concern. The background shows a brick wall and some greenery, indicating they are outside near the school.\n\nNext, the video shifts to a different character, a woman with long dark hair, who is also dressed in a school uniform. She is speaking directly to the camera, her tone serious and authoritative. The setting here is indoors, possibly within the school itself, as suggested by the presence of a broomstick leaning against the wall behind her. Her demeanor suggests she might be addressing the students or perhaps giving instructions.\n\nFinally, the video returns to the outdoor scene with the three boys. This time, the boy with glasses is smiling and laughing, indicating a shift in mood. He seems to be sharing a joke or a light-hearted moment with his friends. The other two boys are also smiling, and the overall atmosphere has become more relaxed and friendly compared to the initial tension in the corridor. The background remains consistent with the previous outdoor scene, reinforcing the continuity of the setting.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 99.33,
+    "generation_time_s": 11.9
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_11.mp4",
+    "summary": "The video opens with a scene inside a grand, ornate building, possibly a castle or a large mansion, characterized by high ceilings and intricate architectural details. A person with long hair is seen running through a doorway, their movement suggesting urgency or fear. The camera then shifts to a dimly lit, stone-walled corridor where a large, menacing creature resembling a giant spider is approaching. The creature's presence adds an element of danger and suspense.\n\nThe scene transitions to a chaotic bathroom setting, where a person in a school uniform is seen amidst broken furniture and debris. The environment is filled with chaos as the person appears to be in distress, possibly trying to escape or defend themselves against unseen threats. The bathroom is equipped with multiple sinks and mirrors, and the walls are tiled, indicating a typical school restroom. The person's struggle and the surrounding destruction suggest a high-stakes situation, likely involving magical elements given the context of the earlier scene with the giant spider-like creature.\n\nThroughout the video, the settings shift from the grand interior of a castle to the confined, chaotic space of a school bathroom, highlighting a progression from a sense of awe and wonder to one of intense peril and action.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 66.55,
+    "generation_time_s": 9.3
+  },
+  {
+    "video_category": "MC",
+    "sub_category": "Multiple_objects_or_subjects",
+    "video_name": "MOS_v_12.mp4",
+    "summary": "The video opens with a close-up shot of a person's hand holding a wand, suggesting a magical or fantastical setting. The scene quickly transitions to a young boy with red hair, dressed in a school uniform, looking up in awe or fear as he appears to be in a grand, possibly magical environment. The next frame introduces a large, muscular creature with a menacing expression, hinting at an impending confrontation or danger. This creature is then shown in a different setting, possibly a laboratory or a room filled with machinery, where it is being restrained by mechanical arms, indicating a struggle or capture.\n\nThe narrative shifts to a chaotic scene inside a building, likely a school given the presence of students in uniforms. Debris and smoke fill the air as students run frantically, suggesting a battle or an explosion has just occurred. The camera captures the urgency and panic on their faces as they flee through the wreckage. The final frames show another young boy, also in a school uniform, standing amidst the rubble, looking around in confusion or distress. The overall atmosphere is tense and chaotic, with elements of magic, conflict, and destruction woven throughout the scenes.",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "precision": "4-bit",
+    "num_frames": 16,
+    "video_duration_s": 56.42,
+    "generation_time_s": 7.6
+  }
+]
