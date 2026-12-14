@@ -3,7 +3,7 @@ Copyright (c) 2026 Zakaria El Idrissi, Mohamed-Amine Chadi, and Samar Mouchawrab
 
 The annotations of HiViD (the files in dataset/dataset_labels/ and
 dataset/video_sources.csv) and the five videos recorded by the authors
-(shared on request, see README.md) are licensed under the Creative Commons
+(in dataset/dataset_videos/) are licensed under the Creative Commons
 Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
 
 You are free to share and adapt this material for non-commercial
@@ -14,9 +14,10 @@ Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
 Summary:           https://creativecommons.org/licenses/by-nc/4.0/
 
 This license does NOT cover the film and YouTube extracts used in HiViD.
-These extracts remain the property of their respective owners and are
-not stored in this repository. dataset/video_sources.csv gives the
-information needed to identify them.
+These extracts remain the property of their respective owners. They are
+included in dataset/dataset_videos/ for non-commercial research only,
+and dataset/video_sources.csv gives the information needed to identify
+their sources.
 
 The code in this repository is licensed separately under the MIT License
 (see LICENSE).
